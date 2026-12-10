@@ -11,9 +11,6 @@ sGym is a mobile application for managing a fitness club. It makes it easy for c
 - Admin panel featuring a user list and role management.
 - Membership pass in the form of a QR code that refreshes every 30 seconds. The app blocks screenshots while the pass is displayed.
 
-## Screenshots
-
-
 ## Technologies and Libraries
 
 - **Flutter and Dart** — UI application; requires Dart SDK: `^3.9.0`.
@@ -38,3 +35,8 @@ The codebase is divided into feature modules (`auth`, `schedule`, `user`, `admin
 - **Data** — data sources, models, and repository implementations that communicate with Firebase.
 
 Dependencies are configured in `lib/core/config/injection_container.dart`, and application routes in `lib/core/config/app_router.dart`.
+
+## Screenshots
+<p>
+  <img width="260" alt="sGym_gif" src="https://github.com/user-attachments/assets/63aaaae4-fed1-4aa6-bbc5-bc4bbd509154" />
+</p>
